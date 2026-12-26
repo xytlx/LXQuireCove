@@ -1,0 +1,24 @@
+LXQuireCove 0.1.0
+Portable bookshelf for Windows x64 with .NET Framework 4.8 or later
+
+1. Extract the Windows ZIP. Double-click LXQuireCove.exe.
+   This free build is unsigned. Verify the source and checksum before use.
+2. Choose a folder or drop several folders onto the window.
+   Use only local, unprotected EPUB files you have permission to scan.
+3. Select a series or author, then select a book and choose Show in Explorer.
+   Use Missing info to find missing metadata. Skipped explains rejected items.
+
+English is the default. Select 简体中文 at the top to switch languages.
+Only your language choice is saved. Each new session starts with an empty shelf.
+Reset clears filters. Clear shelf forgets folders without changing your books.
+Export CSV creates a new file with full paths. Use a fresh name and keep it private.
+
+Ctrl+O adds a folder. Ctrl+F searches. F5 rescans. Esc cancels or resets.
+F1 opens help. Press Enter in the results to locate a selected book.
+
+简体中文
+解压后双击 LXQuireCove.exe，在窗口右上角选择“简体中文”。
+只添加你有权扫描的本地无保护 EPUB 所在文件夹。可一次拖入多个文件夹。
+选择丛书或作者，再选中书籍，点击“定位原文件”。查看“缺失信息”或“已跳过”了解原因。
+“重置”清除筛选。“清空书架”只忘记文件夹，不改变书籍。重启后需重新添加文件夹。
+导出 CSV 需使用新文件名，文件包含完整路径，请妥善保管。
