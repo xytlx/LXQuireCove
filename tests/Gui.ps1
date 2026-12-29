@@ -18,7 +18,7 @@ function Render-Shelf([string]$name, [int]$width=1216, [int]$height=770) {
     $view.UpdateLayout()
     Flush-Layout
     $view.UpdateLayout()
-    Check ($view.ActualWidth -le $width -and $view.ActualHeight -le $height) 'window bounds'
+    Check ($view.ActualWidth -le $width -and $view.ActualHeight -le $height) "window bounds $($view.ActualWidth),$($view.ActualHeight) vs $width,$height"
     $image = [Windows.Media.Imaging.RenderTargetBitmap]::new($width,$height,96,96,[Windows.Media.PixelFormats]::Pbgra32)
     $image.Render($view)
     if ($Screens) {

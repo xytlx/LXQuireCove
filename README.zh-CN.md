@@ -1,5 +1,8 @@
 # LXQuireCove 跨文件夹电子书书架
 
+**0.1.1**  调整了窗口颜色，保留原有文件和偏好设置。 修复窄窗口尺寸取整偏差。
+
+
 从多个目录浏览 EPUB，按作者和丛书查找、核对卷号，并在文件资源管理器中选中原书。无需建立副本。
 
 [English](README.md) · [构建与测试](docs/testing.md) · [权利说明](RIGHTS.md)
@@ -26,4 +29,4 @@ Ctrl+O 添加文件夹，Ctrl+F 搜索，F5 重新扫描，Esc 取消扫描或�
 
 程序读取第一个 OPF 和首个可用丛书，支持 EPUB 2/3 作者字段、EPUB 3 集合属性以及 `calibre:series` 与 `calibre:series_index` 扩展。书封由程序本地排版，不读取正文、不下载封面、不解除保护。有加密标记的书一律跳过，可能包括仅使用字体混淆的文件。详见[限制与复测](docs/testing.md)。
 
-版本 0.1.0，采用 [MIT 许可](LICENSE)。
+版本 0.1.1，采用 [MIT 许可](LICENSE)。

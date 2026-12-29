@@ -1,4 +1,4 @@
-LXQuireCove 0.1.0
+LXQuireCove 0.1.1
 Portable bookshelf for Windows x64 with .NET Framework 4.8 or later
 
 1. Extract the Windows ZIP. Double-click LXQuireCove.exe.

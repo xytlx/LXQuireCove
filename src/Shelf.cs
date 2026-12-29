@@ -19,8 +19,8 @@ using Forms = System.Windows.Forms;
 [assembly: AssemblyTitle("LXQuireCove")]
 [assembly: AssemblyDescription("A read-only shelf for local EPUB collections")]
 [assembly: AssemblyCompany("xytlx")]
-[assembly: AssemblyVersion("0.1.0.0")]
-[assembly: AssemblyFileVersion("0.1.0.0")]
+[assembly: AssemblyVersion("0.1.1.0")]
+[assembly: AssemblyFileVersion("0.1.1.0")]
 [assembly: System.Runtime.Versioning.TargetFramework(".NETFramework,Version=v4.8")]
 
 namespace Quire
@@ -42,7 +42,7 @@ namespace Quire
         public string Group { get; private set; }
         public string Number { get; private set; }
         public string Color { get; private set; }
-        static readonly string[] Cloths = {"#185348","#954D32","#435A70","#715339","#2D6667","#685064","#475936"};
+        static readonly string[] Cloths = {"#185348","#7C42BF","#435A70","#435884","#2D6667","#4e5866","#375b4b"};
         public Row(Book b, bool zh) {
             Source = b;
             int index = 0;
@@ -52,7 +52,7 @@ namespace Quire
             Group = b.Series == "" ? "—" : b.Series;
             Number = b.Volume != "" ? b.Volume : (b.MissingVolume ? (zh ? "缺失" : "Missing") : "—");
             if (b.Reason != "") {
-                Color = "#726351";
+                Color = "#57667b";
                 Group = Number = "";
                 Byline = Library.Explain(b.Reason,zh);
             }
@@ -316,9 +316,9 @@ namespace Quire
 
         void Highlight(string id, bool active, bool dark) {
             var b = Btn(id);
-            b.Background = Paint(dark ? (active ? "#346458" : "#133D36") : (active ? "#184E43" : "#FFFDF8"));
-            b.BorderBrush = Paint(dark ? (active ? "#668A77" : "#133D36") : (active ? "#184E43" : "#C7CDC1"));
-            b.Foreground = Paint(dark || active ? "#FFF8E8" : "#173F37");
+            b.Background = Paint(dark ? (active ? "#346458" : "#133D36") : (active ? "#184E43" : "#FCFDFE"));
+            b.BorderBrush = Paint(dark ? (active ? "#668A77" : "#133D36") : (active ? "#184E43" : "#C7CBD2"));
+            b.Foreground = Paint(dark || active ? "#EBFCFD" : "#173F37");
             AutomationProperties.SetItemStatus(b,active ? L("Selected","已选中") : "");
         }
 

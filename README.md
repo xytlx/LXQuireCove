@@ -1,5 +1,8 @@
 # LXQuireCove
 
+**0.1.1**  Updated window colors. Your files and saved preferences keep their existing format. Fixed rounding at narrow window sizes.
+
+
 Browse local EPUBs across folders without importing them into another library.
 Find an author, check a series in volume order and select the original file in Windows Explorer.
 
@@ -32,4 +35,4 @@ The shelf uses the first OPF package and first usable series. It reads EPUB 2/3 
 
 ## License
 
-[MIT](LICENSE) · Version 0.1.0
+[MIT](LICENSE) · Version 0.1.1

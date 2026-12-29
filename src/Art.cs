@@ -18,17 +18,17 @@ namespace Quire
             var forest = Paint("#174A40");
             var leaf = Paint("#3B7160");
             var blue = Paint("#A7BEB0");
-            var rust = Paint("#AC5932");
-            var brass = Paint("#D89C5E");
-            var cream = Paint("#FFE8B9");
-            var paper = Paint("#FAF8F2");
+            var rust = Paint("#3F6DC7");
+            var brass = Paint("#8BA9E3");
+            var cream = Paint("#BEF4F9");
+            var paper = Paint("#F6F8FC");
             var ink = new Pen(forest, 1.4);
             var gilt = new Pen(cream, 1.25);
             using (var dc = drawing.Open()) {
                 dc.DrawRectangle(Brushes.Transparent,null,new Rect(0,0,440,204));
                 dc.PushClip(Geometry.Parse("M96,177 A123,123 0 1 1 340,177 Z"));
-                dc.DrawRectangle(Paint("#F2E8D3"),null,new Rect(76,0,280,188));
-                dc.DrawEllipse(Paint("#D88A4B"),null,new Point(249,75),35,35);
+                dc.DrawRectangle(Paint("#D0EFF1"),null,new Rect(76,0,280,188));
+                dc.DrawEllipse(Paint("#789CE2"),null,new Point(249,75),35,35);
                 for (int i = 0; i < 12; i++)
                     dc.DrawLine(new Pen(cream,.9), new Point(204,73+i*3),new Point(294,73+i*3));
                 dc.DrawGeometry(blue,null,Geometry.Parse("M64,75 L128,62 164,81 180,77 231,108 279,86 291,89 341,50 377,84 V170 H64 Z"));
